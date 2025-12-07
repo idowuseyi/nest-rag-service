@@ -1,0 +1,41 @@
+# compiled output
+/dist
+/node_modules
+
+# logs
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# os
+.DS_Store
+
+# tests
+/coverage
+/.nyc_output
+
+# ide
+/.idea
+/.vscode
+*.swp
+*.iml
+
+# npm
+package-lock.json
+
+# environment
+.env
+.env.production
+.env.development
+.env.test
+
+# nest
+/dist/
+/coverage/
+/.nest/
+
+# typescript
+*.tsbuildinfo
+
+# docker
+docker-compose.override.yml

@@ -1,0 +1,25 @@
+version: '3.8'
+services:
+  app:
+    build: .
+    ports:
+      - "4100:4100"
+    environment:
+      - OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
+      - CHROMA_DB_URL=http://chromadb:8000
+      - PORT=4100
+    depends_on:
+      - chromadb
+    volumes:
+      - .:/usr/src/app
+      - /usr/src/app/node_modules
+
+  chromadb:
+    image: chromadb/chroma
+    ports:
+      - "5100:8000"
+    volumes:
+      - chroma-data:/chroma/chroma
+
+volumes:
+  chroma-data:
