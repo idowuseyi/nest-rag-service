@@ -39,3 +39,7 @@ package-lock.json
 
 # docker
 docker-compose.override.yml
+
+# cursor
+.cursorrules
+.corsorrules
